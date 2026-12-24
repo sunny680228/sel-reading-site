@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SEL 融入閱讀教學的實踐：從文本理解走向自我覺察、同理、溝通與負責任的決定。">
+  <title>SEL 融入閱讀教學的實踐</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="hero">
+    <nav class="topbar" aria-label="主要導覽">
+      <a class="brand" href="#home"><span>釧</span>我的語文課這樣教</a>
+      <div class="navlinks">
+        <a href="#mood">心情溫度計</a><a href="#framework">教學架構</a><a href="#five">SEL 五力</a><a href="#cases">五類課例</a><a href="#transfer">帶回教室</a>
+      </div>
+    </nav>
+    <div class="hero-copy" id="home">
+      <p class="eyebrow">READING × SOCIAL EMOTIONAL LEARNING</p>
+      <h1>SEL 融入閱讀教學的實踐</h1>
+      <img class="emotion-sprites" src="assets/images/emotion-sprites.png" alt="五隻不同顏色和表情的情緒小精靈">
+      <p class="lead">讓文本成為安全的情緒模擬器，陪學生在閱讀中認識自己、同理他人，也練習做出更好的選擇。</p>
+    </div>
+    <div class="hero-cards" aria-label="課程核心">
+      <article><span>WHY</span><h2>從情緒進入文本</h2><p>情緒不是閱讀之外的附加活動，而是理解人物、情節與衝突的重要線索。</p><strong>讀懂人物，也讀懂自己</strong></article>
+      <article><span>HOW</span><h2>用策略深化思考</h2><p>透過命名、推論、換位、協商與決策，把理解策略轉化為可練習的社會情緒能力。</p><strong>每一個提問，都有能力指向</strong></article>
+      <article><span>TRANSFER</span><h2>把理解帶回生活</h2><p>從課文情境延伸到真實處境，讓學生說出感受、看見需求並選擇合宜行動。</p><strong>閱讀的終點，是更好的行動</strong></article>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section mood-section" id="mood">
+      <div class="section-head"><p>OPENING｜暖身互動</p><h2>此刻的心情，有幾度？</h2><p>移動溫度計，選出現在最接近的心情分數；再從下方挑出兩個貼近此刻的心情詞，和身旁夥伴分享。</p></div>
+      <div class="mood-interactive">
+        <div class="thermometer-wrap">
+          <div class="mood-score"><output id="moodScore" for="moodRange">5</output><span>／10</span></div>
+          <div class="thermometer" aria-hidden="true"><div class="mercury" id="moodMercury"></div></div>
+          <input id="moodRange" type="range" min="1" max="10" value="5" aria-label="選擇現在的心情分數">
+          <div class="scale"><span>1｜低落</span><span>5｜平穩</span><span>10｜充滿能量</span></div>
+        </div>
+        <div class="mood-reflection" aria-live="polite">
+          <p class="mood-kicker">此刻的狀態</p><h3 id="moodTitle">慢慢安定，準備進入今天的學習</h3><p id="moodPrompt">不用急著改變它，先看見自己的感受。</p>
+          <div class="mood-words" aria-label="選擇兩個心情詞"><button type="button">期待</button><button type="button">平靜</button><button type="button">好奇</button><button type="button">安心</button><button type="button">疲累</button><button type="button">緊張</button><button type="button">煩躁</button><button type="button">無力</button><button type="button">興奮</button><button type="button">有壓力</button></div>
+          <p class="selection" id="moodSelection">請選擇 2 個心情詞。</p>
+        </div>
+      </div>
+      <div class="opening-bridge">
+        <article><span>自我管理</span><h3>先回到教師自己的經驗</h3><p>在學校遇到快爆炸或很無力的時候，你平常用什麼「小撇步」讓自己冷靜或充電？</p></article>
+        <article><span>社會覺察 × 人際技巧</span><h3>分享後，我有什麼感覺？</h3><p>聽見別人的經驗後，再回看自己的分數：感受有沒有改變？有人理解與陪伴時，內在發生了什麼變化？</p></article>
+        <article><span>負責任的決定</span><h3>從情緒走向選擇</h3><p>情緒沒有好壞，但行動會帶來影響。辨認情緒、看見需要，才能選擇兼顧自己與他人的做法。</p></article>
+      </div>
+    </section>
+    <section class="section intro" id="framework">
+      <div class="section-head"><p>01｜教學架構</p><h2>閱讀理解，是 SEL 最自然的練習場</h2><p>一篇文本同時提供人物、事件、情緒與選擇。教師不必另起爐灶，只要調整提問與任務，就能讓閱讀策略和 SEL 能力彼此支援。</p></div>
+      <div class="image-card featured"><button class="zoom" data-image="assets/images/sel-framework.jpg" data-alt="SEL 社會情緒學習五大核心能力圖" aria-label="放大 SEL 五大核心能力圖"><img src="assets/images/sel-framework.jpg" alt="SEL 社會情緒學習五大核心能力圖"></button><p>五大核心能力彼此連動：先辨識內在狀態，再調節行動、理解他人、建立關係，最後做出兼顧自己與他人的決定。</p></div>
+      <div class="principle-grid">
+        <article><b>① 找到文本節點</b><p>人物遇見困境、情緒轉折、關係衝突或兩難選擇的地方，就是 SEL 的切入點。</p></article>
+        <article><b>② 換一種提問</b><p>從「發生什麼事」走向「你從哪裡看出來」「他需要什麼」「還能怎麼做」。</p></article>
+        <article><b>③ 產出可見思考</b><p>用心情曲線、人物關係圖、立場光譜或決策樹，讓推論與選擇變得可討論。</p></article>
+      </div>
+      <div class="reading-sel-bridge">
+        <div><small>閱讀理解</small><b>找證據</b><p>從人物語言、行動、情節與敘事線索，建立有根據的理解。</p></div><span>→</span>
+        <div><small>SEL 覺察</small><b>讀感受與需要</b><p>由文本證據推論人物的情緒、觀點、需求與關係變化。</p></div><span>→</span>
+        <div><small>SEL 行動</small><b>想選擇與影響</b><p>比較不同回應的後果，再連結自身經驗，形成可實踐的選擇。</p></div>
+      </div>
+      <p class="bridge-note"><b>閱讀讓 SEL 不停留在口號：</b>文本提供安全距離與共同證據，學生先討論人物，再逐步回到自己；SEL 也讓閱讀不只找答案，而是深入理解人物為何如此感受、如何做決定，以及每個行動如何影響關係。</p>
+    </section>
+
+    <section class="section tinted" id="five">
+      <div class="section-head"><p>02｜SEL 五力</p><h2>五種能力，五條閱讀進路</h2><p>每一力都從閱讀理解策略出發，連到可觀察、可表達、可行動的學習任務。</p></div>
+      <div class="five-path">
+        <article><span>01</span><div><small>SELF-AWARENESS</small><h3>自我覺察｜讀懂自己</h3><p>情緒詞彙命名、心情溫度計、連結自身經驗。</p><em>核心提問：我現在有什麼感受？哪些線索讓我知道？</em></div></article>
+        <article><span>02</span><div><small>SELF-MANAGEMENT</small><h3>自我管理｜調節與堅持</h3><p>心情折線圖、人物困境分析、解決方法盤點。</p><em>核心提問：人物如何走過挫折？哪些方法值得借鏡？</em></div></article>
+        <article><span>03</span><div><small>SOCIAL AWARENESS</small><h3>社會覺察｜同理他人</h3><p>角色換位思考、人物心理推論、多元觀點比較。</p><em>核心提問：站到另一個位置，會看見什麼不同？</em></div></article>
+        <article><span>04</span><div><small>RELATIONSHIP SKILLS</small><h3>人際技巧｜溝通與合作</h3><p>角色扮演、「我訊息」改寫、小組協商討論。</p><em>核心提問：怎麼說，才能讓對方聽見感受與需求？</em></div></article>
+        <article><span>05</span><div><small>RESPONSIBLE DECISION-MAKING</small><h3>負責任的決定｜審慎選擇</h3><p>兩難情境停頓、立場光譜辯論、故事結局改寫、4F 反思。</p><em>核心提問：每個選擇會帶來什麼影響？我願意承擔嗎？</em></div></article>
+      </div>
+      <div class="image-card"><button class="zoom" data-image="assets/images/sel-reading-map.jpg" data-alt="SEL 五大核心能力與閱讀策略、文本對應整理圖"><img src="assets/images/sel-reading-map.jpg" alt="SEL 五大核心能力與閱讀策略、文本對應整理圖" loading="lazy"></button></div>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="section-head"><p>03｜五類課堂實作</p><h2>每一類 SEL，都能從文本裡開始</h2><p>五組課例依序對應自我覺察、自我管理、社會覺察、人際技巧與負責任的決定；每一組都包含策略、提問、可直接使用的句型與延伸資源。</p></div>
+      <article class="case">
+        <div class="case-copy"><span>課例一｜自我覺察</span><h3>《情緒大飯店》：辨認、命名與接納情緒</h3><p>把不同情緒想像成來到飯店住宿的客人。學生先辨認最常出現的「情緒客人」，再描述它的特徵、出現時機與自己如何回應。</p><ul><li><b>閱讀策略：</b>情緒詞彙命名、心情溫度計、連結自身經驗。</li><li><b>討論提問：</b>哪一位情緒客人最常來？哪一位最不受歡迎？如果可以選一位成為長住客人，你會選誰？</li><li><b>文本延伸：</b>《帕拉帕拉山的妖怪》、《愛哭公主》、《生氣王子》、《山田家的氣象報告》、《蠟筆小黑》、《大腳丫跳芭蕾》；可連結翰林五上〈你我之間〉。</li></ul><blockquote>我的情緒大飯店裡，最常來住的客人是＿＿＿＿；它通常在＿＿＿＿的時候出現。我會提供它＿＿＿＿的服務。</blockquote><div class="reading-sel-tag"><b>閱讀 × SEL：</b>從角色與情節辨認情緒證據，再連結自己的身體感受、想法與價值。</div><div class="resource-links"><a href="https://docs.google.com/presentation/d/1KVc_y2h_4IrszEBXVm81Gry-57bodWka/edit?usp=sharing&amp;ouid=101888924361092919082&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">開啟《情緒大飯店》教學簡報</a></div></div>
+        <div class="case-symbol" aria-hidden="true"><span>喜</span><span>怒</span><span>哀</span><span>樂</span><b>看見情緒<br>才能理解自己</b></div>
+      </article>
+      <article class="case reverse">
+        <div class="case-copy"><span>課例二｜自我管理</span><h3>〈我的籃球夢〉：讀出堅持與調節</h3><div class="lesson-flow"><b>① 標題預測</b><p>看到「我的籃球夢」，你覺得課文可能在講什麼？為什麼？</p><b>② 排一排課文</b><p>用先後順序、人事時地物、起因—經過—結果、前後句銜接與結尾感受找排序證據。</p><b>③ 比較文章結構</b><p>順敘：起因→挫折→練習→結果；倒敘：結果／精采片段→起因→挫折→練習→結果。</p><b>④ 濃縮課文大意</b><p>每段整理成「誰＋做什麼」，再串出加入球社、害怕、受挫、練習到投球進籃的歷程。</p><b>⑤ 理解陌生語詞</b><p>從上下文、部件、拆詞與熟字推測「有朝一日、遙不可及、熟能生巧、此起彼落、平分秋色」等詞義。</p><b>⑥ 分意義段與命名</b><p>依人物行動或場景轉換歸併段落：榮耀時刻、入社努力、漸入佳境、關鍵一投。</p><b>⑦ 畫心情曲線</b><p>用空間高低呈現期待、畏懼、高興、緊張、平靜、驕傲與興奮。</p><b>⑧ 內容深究</b><p>討論主角為何從害怕變自信、做了什麼才沒有停在原地，以及「努力一定會成功嗎」。</p></div><blockquote>我是用＿＿＿＿的方法來了解＿＿＿＿的意思，因為＿＿＿＿，所以我推測它的意思是＿＿＿＿。</blockquote><blockquote>主角＿＿＿＿，一開始＿＿＿＿，後來＿＿＿＿，最後＿＿＿＿。他能從＿＿＿＿變成＿＿＿＿，是因為＿＿＿＿。</blockquote><div class="reading-sel-tag"><b>閱讀 × SEL：</b>文章結構讓學生看見「挫折—策略—練習—改變」，理解自我管理不是壓住情緒，而是調節後持續行動。</div><div class="resource-links"><a href="https://sunnyteaching680228.blogspot.com/2026/09/blog-post_21.html" target="_blank" rel="noopener noreferrer">閱讀〈我的籃球夢〉教學文章</a><a href="https://gemini.google.com/share/f256159d395043402496755e3e098d4c?skid=3934322c-fbaa-458b-86f7-f4698e498298" target="_blank" rel="noopener noreferrer">開啟情緒心智圖</a><a href="https://gsyan888.github.io/html5_fun/html5_stroke_parts/html5_stroke_parts.html?by=gsyan&amp;words=%E7%A4%BE%E9%82%80%E8%88%87%E9%81%99%E6%8A%95%E7%86%9F%E5%B7%A7%E5%BD%88%E6%9B%BE%E6%8F%AE%E5%BD%BC%E7%A7%92%E5%96%A7%E5%84%AA%E5%BC%A7" target="_blank" rel="noopener noreferrer">開啟課文生字筆順練習</a><a href="https://share.gemini.google/zH7jlGZKgmWu" target="_blank" rel="noopener noreferrer">開啟課文情緒圖互動</a></div></div>
+        <div class="case-visuals"><button class="zoom" data-image="assets/images/story-structure.jpg" data-alt="順敘法與倒敘法比較圖"><img src="assets/images/story-structure.jpg" alt="順敘法與倒敘法比較圖" loading="lazy"></button><button class="zoom" data-image="assets/images/emotion-curve.jpg" data-alt="主角各階段心情曲線圖"><img src="assets/images/emotion-curve.jpg" alt="主角各階段心情曲線圖" loading="lazy"></button></div>
+      </article>
+      <section class="emotion-chart" aria-labelledby="emotionChartTitle">
+        <h3 id="emotionChartTitle">萬用情緒折線圖</h3>
+        <iframe title="Gemini 原版萬用情緒折線圖" src="https://gemini.google.com/share/f256159d395043402496755e3e098d4c?skid=3934322c-fbaa-458b-86f7-f4698e498298" loading="lazy"></iframe>
+        <div class="resource-links"><a href="https://gemini.google.com/share/f256159d395043402496755e3e098d4c?skid=3934322c-fbaa-458b-86f7-f4698e498298" target="_blank" rel="noopener noreferrer">另開 Gemini 原版折線圖</a></div>
+      </section>
+      <article class="case">
+        <div class="case-copy"><span>課例三｜社會覺察</span><h3>《一個不能沒有禮物的日子》：換位理解彼此心意</h3><p>先用人物關係圖整理：黛拉用長髮換錶鍊，吉姆用金錶換梳子；兩份「沒有用的禮物」卻讓彼此看見最珍貴的心意。</p><div class="lesson-flow"><b>① 讀懂人物關係</b><p>誰用自己的財富換了什麼？想送給誰？最後得到什麼？</p><b>② 從行動推論動機</b><p>黛拉為何願意犧牲長髮？吉姆看到新髮型時為何說不出話？金錶與梳子各自有什麼意義？</p><b>③ 追蹤情緒變化</b><p>整理想禮物、挑禮物、送禮物、收禮物時的心情轉折，並回到文字找證據。</p><b>④ 比較觀點與價值</b><p>互送禮物如何影響兩人的感情？為什麼今年反而是最快樂的耶誕節？</p><b>⑤ 延伸繪本共讀</b><p>觀察封面與場景，逐頁推論角色關係、禮物交換與情緒變化，再以角色口吻寫一封信。</p></div><blockquote>從＿＿＿＿的角度來看，他可能覺得＿＿＿＿，因為文中提到＿＿＿＿；如果我是他，我會＿＿＿＿。</blockquote><div class="question-cloud"><b>事實</b><b>推論</b><b>感受</b><b>觀點</b><b>價值</b></div><div class="reading-sel-tag"><b>閱讀 × SEL：</b>換位推論必須回到文本證據；同理不是替人物找理由，而是理解不同處境如何形成不同觀點。</div><div class="resource-links"><a href="https://docs.google.com/presentation/d/1w814TuG0zaLKX-0P-hX9fTmdSdc92e8l/edit?usp=sharing&amp;ouid=101888924361092919082&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">開啟《一個不能沒有禮物的日子》教學簡報</a></div></div>
+        <div class="case-visuals one"><button class="zoom" data-image="assets/images/gift-story-map.jpg" data-alt="禮物故事的人物關係與禮物交換圖"><img src="assets/images/gift-story-map.jpg" alt="禮物故事的人物關係與禮物交換圖" loading="lazy"></button></div>
+      </article>
+      <article class="case reverse">
+        <div class="case-copy"><span>課例四｜人際技巧</span><h3>〈跑道〉：把衝突改寫成可以對話的句子</h3><div class="lesson-flow"><b>① 讀衝突起點</b><p>比賽前，政彬為什麼對名揚不滿？被換到第一棒後，心裡為什麼不高興？</p><b>② 追蹤情緒起伏</b><p>名揚受傷、隊友相互打氣後，政彬為何「既激動又慚愧」？</p><b>③ 比較語句意義</b><p>故事結尾的「你贏了」與「我們贏了」，分別代表什麼關係轉變？</p><b>④ 角色扮演與協商</b><p>重演衝突片段，先說清楚事實與感受，再提出具體、可共同完成的期待。</p></div><blockquote>當我看見／聽見你＿＿＿＿（事實），我覺得＿＿＿＿（感受），因為＿＿＿＿（原因）；我希望我們可以＿＿＿＿（期待）。</blockquote><div class="reading-sel-tag"><b>閱讀 × SEL：</b>從對話、動作與前後語句讀出關係變化，再把「理解人物」轉成自己能使用的溝通句型。</div></div>
+        <div class="case-visuals one"><button class="zoom" data-image="assets/images/communication-lesson.jpg" data-alt="跑道課文的人際溝通與我訊息練習"><img src="assets/images/communication-lesson.jpg" alt="跑道課文的人際溝通與我訊息練習" loading="lazy"></button></div>
+      </article>
+      <div class="worksheet-block">
+        <div><span>學生學習成果｜已永久去識別化</span><h3>以閱讀進度摘要與 4F 回應整理〈跑道〉</h3><p>學習單呈現學生如何從閱讀摘要、喜愛語句與人物，逐步寫出感受及未來行動。姓名、年級、班級、座號與可辨識的班級資訊均已直接遮蔽於圖片檔。</p></div>
+        <button class="zoom" data-image="assets/images/student-worksheet-public.png" data-alt="已遮蔽姓名、年級、班級與座號的學生閱讀學習單"><img src="assets/images/student-worksheet-public.png" alt="已遮蔽姓名、年級、班級與座號的學生閱讀學習單" loading="lazy"></button>
+      </div>
+      <article class="case">
+        <div class="case-copy"><span>課例五｜負責任的決定</span><h3>《冰紅茶霸凌事件》：從旁觀到採取行動</h3><div class="lesson-flow"><b>① 從封面與目錄預測</b><p>觀察兩位主角與黑影，從八章目錄推測事件如何發展。</p><b>② 小組合作閱讀</b><p>研究員找關鍵線索、觀察員提出不同意見、記錄者整理內容、發言者代表分享。</p><b>③ 情緒覺察</b><p>馬信遇到哪些困難？有哪些情緒？從哪一頁的哪些文字或細節看出來？</p><b>④ 比較回應的影響</b><p>沉默與逃走可能暫時避免衝突，卻也可能累積傷害、失去求助機會。</p><b>⑤ 看見他人的需求</b><p>翔豪做了哪些事支持馬信？這些行動對馬信帶來什麼影響？</p><b>⑥ 決策樹</b><p>區分第一次與多次發生，練習提醒同學、表明感受，或請老師、家長協助。</p><b>⑦ 關懷與採取行動</b><p>主動詢問、陪伴到安全地點；情況超出能力或涉及安全時，立即轉告可信任的師長。</p></div><blockquote>我看見＿＿＿＿（具體行為或狀態），你可能覺得＿＿＿＿；我願意／可以＿＿＿＿（提供具體支持）。</blockquote><blockquote>事實：在＿＿＿＿的時候，＿＿＿＿對我＿＿＿＿。感受：我覺得＿＿＿＿，因為＿＿＿＿。行動：請老師幫我＿＿＿＿，可以嗎？</blockquote><div class="reading-sel-tag"><b>閱讀 × SEL：</b>兩難情境讓學生以角色安全演練選擇；用文本後果檢視行動，練習兼顧安全、關係與責任。</div><div class="resource-links"><a href="https://canva.link/vjwjk0zi9g7gsd5" target="_blank" rel="noopener noreferrer">開啟《冰紅茶霸凌事件》教學簡報</a><a href="https://flipedu.parenting.com.tw/article/010372" target="_blank" rel="noopener noreferrer">閱讀《冰紅茶霸凌事件》教學文章</a><a href="https://g.co/gemini/share/699b90e052d5" target="_blank" rel="noopener noreferrer">開啟同理心學習互動</a></div></div>
+        <div class="case-visuals one"><button class="zoom" data-image="assets/images/decision-tree.jpg" data-alt="面對人際困擾時的決策樹"><img src="assets/images/decision-tree.jpg" alt="面對人際困擾時的決策樹" loading="lazy"></button></div>
+      </article>
+    </section>
+
+    <section class="section closing" id="transfer">
+      <div class="section-head"><p>04｜互動統整與帶回教室</p><h2>讓每位學生都能參與，也能把理解帶回生活</h2></div>
+      <div class="relay-card"><div><small>輪流接力｜增加參與</small><h3>章節接力閱讀</h3><p>長篇文本可將章節分配給小組，以「上一組留下關鍵問題、下一組接續找線索」的方式接力。分享時不只重述情節，也要說出人物感受、關係變化與重要選擇。</p></div><ol><li>說出本章重要事件。</li><li>指出一個情緒或關係線索。</li><li>留下下一組可以追查的問題。</li></ol></div>
+      <div class="section-head compact"><p>通用版 4F｜扣合 SEL 的文本提問</p><h2>從事實走到未來行動</h2><p>4F 不限定特定文本。每一層都要求學生先回到閱讀證據，再逐步連結感受、觀點、價值與選擇。</p></div>
+      <div class="fourf-grid">
+        <article><span>FACTS｜事實</span><h3>故事裡發生了什麼？</h3><ul><li>人物遇到什麼事件、困難或衝突？</li><li>他說了什麼、做了什麼？</li><li>哪些文字或圖像是你的證據？</li></ul><b>SEL 連結：辨識情境，避免只憑感覺判斷。</b></article>
+        <article><span>FEELINGS｜感受</span><h3>人物與我有什麼感受？</h3><ul><li>人物可能感到什麼？情緒如何變化？</li><li>他在意什麼、需要什麼？</li><li>如果你在現場，會有什麼感受？</li></ul><b>SEL 連結：自我覺察、社會覺察。</b></article>
+        <article><span>FINDINGS｜發現</span><h3>我理解了什麼？</h3><ul><li>不同角色的觀點有何不同？</li><li>哪些做法讓關係變好或更緊張？</li><li>這個故事讓你重新思考什麼價值或選擇？</li></ul><b>SEL 連結：同理、多元觀點、關係技巧。</b></article>
+        <article><span>FUTURE｜未來</span><h3>下一次，我可以怎麼做？</h3><ul><li>如果遇到相似情況，你有哪些選擇？</li><li>每個選擇會影響誰？後果可能是什麼？</li><li>哪一個做法能兼顧安全、需要與關係？</li></ul><b>SEL 連結：自我管理、負責任的決定。</b></article>
+      </div>
+      <blockquote class="fourf-sentence">通用分享句型：根據文中的＿＿＿＿，我發現人物感到＿＿＿＿，因為他在意／需要＿＿＿＿。如果我遇到相似情況，我會選擇＿＿＿＿，可能帶來＿＿＿＿的影響。</blockquote>
+      <div class="steps">
+        <article><span>1</span><h3>找轉折</h3><p>圈出人物感受改變、關係衝突或做決定的位置。</p></article><article><span>2</span><h3>定能力</h3><p>選一項最貼近文本的 SEL 核心能力，不必每次五力全包。</p></article><article><span>3</span><h3>搭策略</h3><p>選擇心情曲線、換位推論、我訊息或決策樹等可見工具。</p></article><article><span>4</span><h3>連生活</h3><p>用 4F 提問把事實、感受、發現帶到未來行動。</p></article>
+      </div>
+      <div class="takeaway"><p>透過閱讀，認識自己</p><p>透過閱讀，同理他人</p><p>透過閱讀，看見世界</p><h2>「閱讀」是一份禮物，就讓閱讀帶領我們豐盛。</h2></div>
+    </section>
+  </main>
+
+  <button class="tool-tab draw-tab" id="drawToggle" aria-expanded="false" aria-controls="drawPanel">劃記</button>
+  <aside class="tool-panel draw-panel" id="drawPanel" hidden aria-label="閱讀劃記工具">
+    <div class="panel-title drag-handle"><b>閱讀劃記</b><button data-close="drawPanel" aria-label="收合閱讀劃記">×</button></div>
+    <div class="tool-row"><button class="active" data-mode="browse">瀏覽</button><button data-mode="draw">螢光筆</button><button data-mode="erase">橡皮擦</button></div>
+    <div class="colors" aria-label="畫筆顏色"><button data-color="#ffe66d" style="--c:#ffe66d" aria-label="黃色"></button><button data-color="#ff9eb5" style="--c:#ff9eb5" aria-label="粉色"></button><button data-color="#82c8e8" style="--c:#82c8e8" aria-label="藍色"></button><button data-color="#91d2a4" style="--c:#91d2a4" aria-label="綠色"></button><button data-color="#b9a2dc" style="--c:#b9a2dc" aria-label="紫色"></button></div>
+    <label>筆寬 <input id="brushSize" type="range" min="8" max="36" value="18"></label><button id="clearCanvas">清除全部</button>
+  </aside>
+
+  <button class="tool-tab timer-tab" id="timerToggle" aria-expanded="false" aria-controls="timerPanel">計時</button>
+  <aside class="timer-panel" id="timerPanel" hidden aria-label="課堂倒數計時器">
+    <div class="timer-head drag-handle"><b>課堂小時光</b><button data-close="timerPanel" aria-label="收合倒數計時器">×</button></div>
+    <div class="timer-display" id="timerDisplay" aria-live="polite">05:00</div>
+    <div class="time-inputs"><label>分<input id="minutes" type="number" min="0" max="99" value="5"></label><label>秒<input id="seconds" type="number" min="0" max="59" value="0"></label></div>
+    <div class="tool-row"><button id="startTimer">開始</button><button id="resetTimer">重設</button></div>
+    <div class="timer-options"><label>配色 <input id="timerColor" type="color" value="#718b91"></label><label><input id="soundToggle" type="checkbox" checked> 提示音</label></div>
+    <div class="tool-row"><button id="shrinkTimer">縮小</button><button id="growTimer">放大</button></div>
+  </aside>
+  <canvas id="annotationCanvas" aria-hidden="true"></canvas>
+
+  <dialog id="imageDialog"><button id="closeDialog" aria-label="關閉放大圖片">×</button><img id="dialogImage" alt=""></dialog>
+  <footer>SEL 融入閱讀教學的實踐｜陳佳釧老師</footer>
+  <script src="script.js?v=5"></script>
+</body>
+</html>
